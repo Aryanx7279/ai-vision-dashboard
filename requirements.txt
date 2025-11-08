@@ -1,0 +1,18 @@
+fastapi==0.115.5
+uvicorn[standard]==0.30.6
+python-multipart==0.0.20
+yt-dlp==2025.10.22
+
+opencv-python==4.10.0.84
+numpy==1.26.4
+Pillow>=10.4
+
+torch==2.4.1
+torchvision==0.19.1
+ultralytics==8.3.49
+
+# FER works best on this pinned version
+fer==22.4.0
+mtcnn==1.0.0
+
+websockets==13.1
